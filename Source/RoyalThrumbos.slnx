@@ -6,4 +6,28 @@
     <BuildType Name="Release" />
   </Configurations>
   <Project Path="RoyalThrumbos/RoyalThrumbos.csproj" />
+  <Folder Name="/XML/1.7/Patches/Vanilla Genetics/">
+    <File Path="../1.7/Patches/Vanilla Genetics/ThrumboGenes.xml" />
+  </Folder>
+  <Folder Name="/XML/About/">
+    <File Path="../About/about.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/ThingDefs_Items/">
+    <File Path="../1.7/Defs/ThingDefs_Items/ThrumboRoyal_Horns.xml" />
+    <File Path="../1.7/Defs/ThingDefs_Items/ThrumboRoyal_Resources.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Patches/A Dog Said/">
+    <File Path="../1.7/Patches/A Dog Said/Patch.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Patches/Combat Extended/">
+    <File Path="../1.7/Patches/Combat Extended/ThrumboRoyal_Horns.xml" />
+    <File Path="../1.7/Patches/Combat Extended/ThrumboRoyal_Resources.xml" />
+    <File Path="../1.7/Patches/Combat Extended/ThrumboRoyal.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Storyteller/">
+    <File Path="../1.7/Defs/Storyteller/Incidents_Map_Misc.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/ThingDefs_Races/">
+    <File Path="../1.7/Defs/ThingDefs_Races/ThrumboRoyal.xml" />
+  </Folder>
 </Solution>

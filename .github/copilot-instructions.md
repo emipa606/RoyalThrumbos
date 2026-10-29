@@ -1,54 +1,44 @@
-# GitHub Copilot Instructions for RimWorld Modding Project - "Royal Thrumbos"
+# GitHub Copilot Instructions for Royal Thrumbos (Continued) Mod
 
 ## Mod Overview and Purpose
-
-The "Royal Thrumbos" mod aims to introduce a new game experience by adding Royal Thrumbos, a majestic and rare creature, to the RimWorld universe. These creatures add a layer of strategic depth to the game by offering unique interactions, challenges, and rewards for players who encounter them.
+The Royal Thrumbos (Continued) mod is an update and continuation of Andross's original Royal Thrumbos mod for the game RimWorld. It adds new majestic and fluffy creatures known as the royal thrumbos to the game. The royal thrumbos can be cuddled, sheared for their wool, milked for their mood-enhancing milk, and can be used as pack animals. Additionally, the mod includes several bug fixes and updates to the original mod's features.
 
 ## Key Features and Systems
+The Royal Thrumbos (Continued) mod includes several key features and systems, including:
 
-- **Royal Thrumbo Incident**: A new world event where rare Royal Thrumbos may pass through the player's map. This event is handled by the `IncidentWorker_RoyalThrumboPass` class.
-- **Custom Thrumbo Definition**: The Royal Thrumbo is defined with specific characteristics through `PawnKindDef_RoyalThrumbo` and `ThingDef_RoyalThrumbo` classes, ensuring they have unique behaviors and stats compared to regular thrumbos.
-- **Butchering Products**: Custom logic for butcher products is implemented in `Pawn_ButcherProducts` to ensure players receive advantageous rewards from Royal Thrumbos.
+- Royal Thrumbos: New majestic and fluffy creatures that can be cuddled, sheared for their wool, milked for their milk, and used as pack animals.
+- Butcher Products: Royal thrumbos can now drop horns when butchering, thanks to the use of Harmony patching.
+- Compatibility: The mod is compatible with several other popular RimWorld mods, including A Dog Said, Combat Extended, and Giddy-Up.
 
 ## Coding Patterns and Conventions
+The Royal Thrumbos (Continued) mod follows several coding patterns and conventions, including:
 
-- **Static Classes Usage**: Several components, such as `Main`, `Pawn_ButcherProducts`, `PawnKindDef_RoyalThrumbo`, and `ThingDef_RoyalThrumbo`, are implemented using static classes to streamline data access and manipulation, minimizing instantiation overhead.
-- **Naming Conventions**: Classes and methods follow PascalCase naming, ensuring readability and consistency throughout the codebase.
-- **Embedded Documentation**: It's encouraged to include XML documentation comments for methods explaining their purpose and usage.
-
-## XML Integration
-
-XML files in RimWorld mods are commonly used for defining game objects, events, and attributes. This project should leverage XML for defining the basic blueprint of the Royal Thrumbo, detailing parameters such as health, speed, and other attributes directly within the `Defs` folder.
-
-### Suggestions for XML Integration:
-- Define Royal Thrumbo properties, behaviors, and event triggers in XML.
-- Link XML-defined Thrumbos with C# logic for dynamic behavior implementation.
-
-## Harmony Patching
-
-Harmony is used to patch existing game functions, allowing the mod to alter or extend functionality without directly modifying game code.
-
-- **Incident Initialization**: Use Harmony to patch base incident functions to include Royal Thrumbos.
-- **Custom Logic Injection**: Implement unique game logic where Royal Thrumbos interact with standard game events or objects.
-
-### Example:
-csharp
-var harmony = new Harmony("com.example.RoyalThrumbos");
-harmony.Patch(
-    original: AccessTools.Method(typeof(SomeExistingClass), "SomeMethod"),
-    postfix: new HarmonyMethod(typeof(MyPatchClass), nameof(MyPatchMethod))
-);
-
+- C# Code: The mod includes several C# files that define the behavior of the royal thrumbos and their interactions with the game world. These files include Main.cs, IncidentWorker_RoyalThrumboPass.cs, Pawn_ButcherProducts.cs, PawnKindDef_RoyalThrumbo.cs, and ThingDef_RoyalThrumbo.cs.
+- XML Integration: The mod includes several XML files that define the properties and behaviors of the royal thrumbos and their interactions with the game world. These files include Defs\Storyteller\Incidents_Map_Misc.xml, Defs\ThingDefs_Items\ThrumboRoyal_Horns.xml, Defs\ThingDefs_Items\ThrumboRoyal_Resources.xml, and Defs\ThingDefs_Races\ThrumboRoyal.xml.
+- Harmony Patching: The mod includes Harmony patching to modify the game's behavior and add new features. The patching is done in the Pawn_ButcherProducts.cs file.
 
 ## Suggestions for Copilot
+Here are some suggestions for using GitHub Copilot with the Royal Thrumbos (Continued) mod:
 
-- **General Suggestions**: Implement method stubs for new feature ideas or utility functions that could enhance the Royal Thrumbo experience.
-- **Debugging Enhancements**: Generate additional logging code to help identify and resolve unexpected behaviors.
-- **Unit Test Scaffolding**: Automatically create basic testing structure for critical logic, especially concerning event handling and Royal Thrumbo behavior.
-- **Efficiency Improvement**: Suggest code optimizations or alternative approaches for performance-critical sections, particularly in large-scale maps or with numerous Royal Thrumbos.
+- C# Code: When working with C# code in the Royal Thrumbos (Continued) mod, you can use Copilot to generate code snippets for event handlers, methods, and other common tasks. Copilot can also generate code for new classes and methods based on the existing code in the mod.
+- XML Integration: When working with XML files in the Royal Thrumbos (Continued) mod, you can use Copilot to generate XML snippets for new definitions and properties. Copilot can also generate XML code for complex definitions and properties based on the existing XML code in the mod.
+- Harmony Patching: When working with Harmony patching in the Royal Thrumbos (Continued) mod, you can use Copilot to generate code snippets for new patches and modifications. Copilot can also generate code for complex patches and modifications based on the existing Harmony patching code in the mod.
 
-This instruction file aims to ensure a coherent development process, guiding the integration of advanced features and maintaining clean, well-documented code. Happy modding!
+## Conclusion
+The Royal Thrumbos (Continued) mod is a great example of a RimWorld mod that uses XML integration, C# code, and Harmony patching to add new features and systems to the game. By following the coding patterns and conventions used in the mod, and by using GitHub Copilot to generate code snippets and suggestions, you can easily contribute to the mod or create your own RimWorld mods.
 
---- 
+## Project Solution Guidelines
+- Relevant mod XML files are included as Solution Items under the solution folder named XML, these can be read and modified from within the solution.
+- Use these in-solution XML files as the primary files for reference and modification.
+- The `.github/copilot-instructions.md` file is included in the solution under the `.github` solution folder, so it should be read/modified from within the solution instead of using paths outside the solution. Update this file once only, as it and the parent-path solution reference point to the same file in this workspace.
+- When making functional changes in this mod, ensure the documented features stay in sync with implementation; use the in-solution `.github` copy as the primary file.
+- In the solution is also a project called Assembly-CSharp, containing a read-only version of the decompiled game source, for reference and debugging purposes.
+- For any new documentation, update this copilot-instructions.md file rather than creating separate documentation files.
 
-This detailed file should help anyone new to the project understand its structure and how to effectively contribute to its development.
+
+## Hard rules (must follow)
+- Do NOT run commands that modify the repo (no git commit, git apply, dotnet format) unless explicitly asked.
+- Prefer minimal reads: read only the smallest code region needed (around the suspicious lines).
+- When mentioning SonarQube issues, automatically use the SonarQube MCP service to fetch and address issues instead of making inferred fixes without querying SonarQube first.
+- When mentioning the rimworld log, automatically use the Rimworld MCP service to fetch the log.
+
