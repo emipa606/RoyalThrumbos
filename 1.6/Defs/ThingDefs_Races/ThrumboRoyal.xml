@@ -102,10 +102,18 @@
       <canCrossBreedWith>
         <li MayRequire="Ludeon.RimWorld.Odyssey">AlphaThrumbo</li>
         <li>Thrumbo</li>
+        <li MayRequire="Mlie.MoreThrumbos">GingerThrumbo</li>
+        <li MayRequire="Mlie.MoreThrumbos">BlondThrumbo</li>
+        <li MayRequire="Mlie.MoreThrumbos">BlackThrumbo</li>
+        <li MayRequire="Mlie.MoreThrumbos">SilverThrumbo</li>
       </canCrossBreedWith>
       <crossAggroWith>
         <li MayRequire="Ludeon.RimWorld.Odyssey">AlphaThrumbo</li>
         <li>Thrumbo</li>
+        <li MayRequire="Mlie.MoreThrumbos">GingerThrumbo</li>
+        <li MayRequire="Mlie.MoreThrumbos">BlondThrumbo</li>
+        <li MayRequire="Mlie.MoreThrumbos">BlackThrumbo</li>
+        <li MayRequire="Mlie.MoreThrumbos">SilverThrumbo</li>
       </crossAggroWith>
       <willNeverEat>
         <li MayRequire="Ludeon.RimWorld.Royalty">Plant_TreeAnima</li>
@@ -148,6 +156,9 @@
     <combatPower>600</combatPower>
     <canArriveManhunter>false</canArriveManhunter>
     <ecoSystemWeight>1</ecoSystemWeight>
+    <abilities>
+      <li MayRequire="Ludeon.RimWorld.Odyssey">ThrumboRoar</li>
+    </abilities>
     <lifeStages>
       <li>
         <label>royal thrumbo calf</label>
